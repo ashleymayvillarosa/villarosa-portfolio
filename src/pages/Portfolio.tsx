@@ -346,7 +346,7 @@ export default function Portfolio() {
 
           {/* Contact Button */}
           <a
-            href="mailto:your.email@example.com"
+            href="mailto:ashleymay.villarosa3254@gmail.com"
             className="scroll-animate opacity-0 translate-y-8 transition-all duration-700 inline-flex items-center gap-2 bg-cyan-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-cyan-500 shadow-lg shadow-cyan-600/30 hover:shadow-cyan-500/50 hover:-translate-y-1 hover:scale-105 btn-hover"
             style={{ transitionDelay: '200ms' }}
           >
@@ -369,7 +369,7 @@ export default function Portfolio() {
               <Linkedin size={24} />
             </a>
             <a
-              href="mailto:ashley.mayvillarosa3254@gmail.com"
+              href="mailto:ashleymay.villarosa3254@gmail.com"
               className="text-gray-400 hover:text-white transition-all duration-300 hover:scale-125 hover:-translate-y-1"
             >
               <Mail size={24} />
