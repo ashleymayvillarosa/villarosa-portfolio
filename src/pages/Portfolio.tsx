@@ -159,38 +159,10 @@ export default function Portfolio() {
                 Full Stack Developer
               </p>
               <p className="text-cyan-50 max-w-xl leading-relaxed animate-fadeInRight" style={{ animationDelay: '0.4s' }}>
-                Passionate about creating elegant solutions through clean code.
-                I love turning complex problems into simple, beautiful interfaces.
+                Passionate about crafting seamless digital experiences through code. With a strong foundation in both frontend and backend technologies, 
+                I specialize in building responsive, user-friendly web applications. My expertise spans Laravel frameworks, database management, 
+                and below skills, allowing me to bring innovative solutions to life. Let's create something amazing together!
               </p>
-
-              {/* Social Links */}
-              <div className="flex gap-4 mt-6 justify-center md:justify-start animate-fadeInUp" style={{ animationDelay: '0.5s' }}>
-                <a
-                  href="https://github.com/yourusername"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-white text-cyan-600 px-5 py-2.5 rounded-full font-medium hover:bg-cyan-50 transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1 btn-hover"
-                >
-                  <Github size={18} />
-                  GitHub
-                </a>
-                <a
-                  href="https://linkedin.com/in/yourusername"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 bg-cyan-700/50 text-white px-5 py-2.5 rounded-full font-medium hover:bg-cyan-700 transition-all duration-300 border border-cyan-400/30 hover:-translate-y-1 btn-hover"
-                >
-                  <Linkedin size={18} />
-                  LinkedIn
-                </a>
-                <a
-                  href="mailto:your.email@example.com"
-                  className="flex items-center gap-2 bg-cyan-700/50 text-white px-5 py-2.5 rounded-full font-medium hover:bg-cyan-700 transition-all duration-300 border border-cyan-400/30 hover:-translate-y-1 btn-hover"
-                >
-                  <Mail size={18} />
-                  Email
-                </a>
-              </div>
             </div>
           </div>
         </div>
@@ -385,19 +357,19 @@ export default function Portfolio() {
           {/* Social Links */}
           <div className="flex justify-center gap-6 mt-10 scroll-animate opacity-0 translate-y-8 transition-all duration-700" style={{ transitionDelay: '300ms' }}>
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/ashleymayvillarosa"
               className="text-gray-400 hover:text-white transition-all duration-300 hover:scale-125 hover:-translate-y-1"
             >
               <Github size={24} />
             </a>
             <a
-              href="https://linkedin.com/in/yourusername"
+              href="https://linkedin.com/in/ashley-may-villarosa-08a8b115b"
               className="text-gray-400 hover:text-white transition-all duration-300 hover:scale-125 hover:-translate-y-1"
             >
               <Linkedin size={24} />
             </a>
             <a
-              href="mailto:your.email@example.com"
+              href="mailto:ashley.mayvillarosa3254@gmail.com"
               className="text-gray-400 hover:text-white transition-all duration-300 hover:scale-125 hover:-translate-y-1"
             >
               <Mail size={24} />
