@@ -75,6 +75,184 @@ const skillCategories = [
   }
 ];
 
+// NDA / Confidential Work Experience data
+const workExperience = [
+  {
+    period: 'Jan 2026',
+    role: 'Software Engineer',
+    description: 'Artist & Performer Management Platform',
+    responsibilities: [
+      'Worked on detailed design specifications and improved visual display.',
+      'Performed responsive testing and ensured correct rendering of icons.',
+      'Implemented error handling for offline mode and logout scenarios.',
+      'Enhanced progress bar, gauge, floating heart animations, ranking logic and point breakdown display.',
+    ],
+    stack: ['TypeScript', 'React', 'Prisma'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Dec 2025',
+    role: 'Software Engineer',
+    description: 'E-Commerce Beauty & Lifestyle Storefront',
+    responsibilities: [
+      'Designed and implemented responsive SP (smartphone) layouts with detailed product display.',
+      'Developed features such as product image zoom, image carousel, meta fields, and dynamic product data rendering.',
+    ],
+    stack: ['Shopify'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Dec 2025',
+    role: 'Software Engineer',
+    description: 'Corporate Succession Planning Tool',
+    responsibilities: [
+      'Developed four user interface screens and implemented multiple button functionalities.',
+    ],
+    stack: ['Laravel', 'Tailwind', 'Docker', 'VSCode'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Nov 2025',
+    role: 'Software Engineer',
+    description: 'Fan Engagement & Community Management Platform',
+    responsibilities: [
+      'Managed testing in mobile environments to ensure compatibility and performance across devices.',
+      'Developed new screens and implemented additional functionalities.',
+      'Handled database management using Prisma ORM and integrated backend services with frontend admin panel screens — total of 12 pages dynamically.',
+    ],
+    stack: ['TypeScript', 'Prisma', 'VSCode'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Oct 2025',
+    role: 'Software Engineer',
+    description: 'Project & Service Management Platform',
+    responsibilities: [
+      'Handled both backend and frontend development, including UI design implementation.',
+      'Developed and integrated new features and functionalities to enhance system performance and user experience.',
+    ],
+    stack: ['Laravel', 'MySQL'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Sep 2025',
+    role: 'Software Engineer',
+    description: 'Content Creator Fan Engagement System',
+    responsibilities: [
+      'Implemented detailed mock screen designs and UI layouts.',
+      'Developed navigation links between pages.',
+      'Implemented backend logic and database integration using Prisma ORM for the screen detail page and home page.',
+    ],
+    stack: ['React', 'Prisma'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Aug 2025',
+    role: 'Software Engineer',
+    description: 'Internal Web Application',
+    responsibilities: [
+      'SP layout screen mobile responsive — 7 sections.',
+    ],
+    stack: ['Laravel'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Jun 2025',
+    role: 'Software Engineer',
+    description: 'Automated Document Delivery System',
+    responsibilities: [
+      'Handled all frontend design implementation and Figma design mock pages.',
+    ],
+    stack: ['Vue.js'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'May 2025',
+    role: 'Software Engineer',
+    description: 'Digital Library System',
+    responsibilities: [
+      'Performed load testing and stress testing of the system.',
+      'Used k6 to automate APIs across multiple scenarios and test cases.',
+      'Recorded results and documentation of scenarios with specification of VUs and duration.',
+    ],
+    stack: ['k6'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Feb 2025 – May 2025',
+    role: 'Software Engineer',
+    description: 'Interactive Learning Platform',
+    responsibilities: [
+      'Fetched data to understand correct and incorrect behaviors through educational videos.',
+      'Added new features and improved existing functionalities.',
+      'Implemented responsive pages for better usability across devices.',
+      'Conducted performance testing and monitored application metrics.',
+      'Maintained the system and resolved bugs.',
+      'Fixed canvas responsiveness to ensure proper display on different screen sizes.',
+      'Improved voice playback sequence and logic for AI interaction clarity.',
+      'Tested the application on various iOS and Android devices.',
+      'Integrated Amazon S3 Bucket for storing and accessing homework images.',
+    ],
+    stack: ['React', 'Next.js', 'Prisma'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Oct 2024 – Feb 2025',
+    role: 'Software Engineer',
+    description: 'HR Information & Workforce Management System',
+    responsibilities: [
+      'Designed and implemented various features for employee and employer users.',
+      'Managed backend logic, data analysis, and dynamic data handling.',
+      'Ensured mobile responsiveness for a seamless user experience across devices.',
+    ],
+    stack: ['Laravel', 'React', 'Tailwind', 'VSCode', 'Windows', 'Docker'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Apr 2024 – Sep 2024',
+    role: 'Software Engineer',
+    description: 'Content Publishing & Talent Matching Platform',
+    responsibilities: [
+      'Structured and optimized data models to improve flexibility, maintainability, and application performance.',
+      'Improved data efficiency and loading speed through better organization and processing.',
+      'Integrated GraphicMagick for image processing and resolution enhancement.',
+      'Built job-matching functionality to connect support roles with suitable candidates.',
+      'Developed scheduling and hiring workflows to match clients with appropriate care personnel.',
+      'Designed and implemented responsive, dynamic UI features for better cross-device usability.',
+      'Implemented email features for system notifications and communication.',
+    ],
+    stack: ['JavaScript', 'Vue.js', 'Tailwind', 'VSCode', 'Windows', 'MySQL'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Dec 2022 – Dec 2024',
+    role: 'Software Engineer',
+    description: 'Job Discovery & Learning Management System',
+    responsibilities: [
+      'Constructed and configured SQL queries and database specifications to support application features.',
+      'Designed and implemented feature behaviors and system structures, followed by manual testing.',
+      'Developed features such as messaging, job search, and job application workflows.',
+      'Implemented UI components and ensured proper functionality and behavior across the application.',
+      'Designed mobile-responsive layouts for a consistent user experience on different devices.',
+    ],
+    stack: ['Laravel', 'jQuery', 'Bootstrap', 'Spring', 'React', 'Tailwind', 'VSCode', 'Windows', 'MySQL'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+  {
+    period: 'Jan 2021 – Oct 2021',
+    role: 'Software Engineer',
+    description: 'Travel Operations & Enrollment SaaS',
+    responsibilities: [
+      'Built and created SQL specifications and designed application features from scratch.',
+      'Implemented system logic and database structures to support application functionality.',
+      'Managed sales-related calculations and generated reports using Excel.',
+      'Monitored and maintained overall system status and data accuracy.',
+    ],
+    stack: ['Laravel', 'AngularJS', 'CSS', 'VSCode', 'Windows', 'MySQL'],
+    phases: ['Requirement Def', 'Basic Design', 'Detail Design', 'Programming', 'Unit Test', 'Integration Test'],
+  },
+];
+
 // Projects data
 const projects = [
   {
@@ -325,6 +503,73 @@ export default function Portfolio() {
                         View Code
                       </a>
                     )}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Work Experience Section */}
+      <section id="experience" className="py-16 px-6 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12 scroll-animate opacity-0 translate-y-8 transition-all duration-700">
+            <h2 className="text-3xl font-bold text-gray-800 mb-3">Professional Experience</h2>
+            <p className="text-gray-500">
+              Project details are kept confidential under NDA &mdash; descriptions reflect the nature of each engagement
+            </p>
+          </div>
+
+          <div className="space-y-6">
+            {workExperience.map((exp, index) => (
+              <div
+                key={index}
+                className="scroll-animate opacity-0 translate-y-8 transition-all duration-700 bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl border border-gray-100 card-hover group"
+                style={{ transitionDelay: `${index * 60}ms` }}
+              >
+                <div className="flex flex-col md:flex-row md:items-start gap-4">
+                  {/* Left: period + role */}
+                  <div className="md:w-48 flex-shrink-0">
+                    <span className="inline-block text-xs font-semibold text-cyan-600 bg-cyan-50 px-3 py-1 rounded-full mb-2">
+                      {exp.period}
+                    </span>
+                    <p className="text-sm font-medium text-gray-500">{exp.role}</p>
+                  </div>
+
+                  {/* Right: details */}
+                  <div className="flex-1">
+                    <h3 className="text-lg font-bold text-gray-800 mb-3 group-hover:text-cyan-600 transition-colors">
+                      {exp.description}
+                    </h3>
+
+                    {/* Responsibilities */}
+                    <ul className="space-y-1 mb-4">
+                      {exp.responsibilities.map((r, i) => (
+                        <li key={i} className="flex items-start gap-2 text-sm text-gray-600">
+                          <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyan-500 flex-shrink-0"></span>
+                          {r}
+                        </li>
+                      ))}
+                    </ul>
+
+                    {/* Stack */}
+                    <div className="flex flex-wrap gap-2 mb-3">
+                      {exp.stack.map((tech, i) => (
+                        <span key={i} className="text-xs bg-blue-50 text-blue-700 px-2.5 py-1 rounded-full font-medium">
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+
+                    {/* Phases */}
+                    <div className="flex flex-wrap gap-1.5">
+                      {exp.phases.map((phase, i) => (
+                        <span key={i} className="text-xs bg-gray-100 text-gray-500 px-2 py-0.5 rounded font-medium">
+                          {phase}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>
